@@ -9,7 +9,7 @@ class Solution:
                 current_score = 0
             else:
                 if current_score == 0:
-                    inner_score = 1
+                    inner_score = 1 
                 else:
                     inner_score = 2 * current_score
                 outer_score = stack.pop()
