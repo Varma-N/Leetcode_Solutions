@@ -1,4 +1,3 @@
-```markdown
 # Problem 856: Score of Parentheses
 
 ## Intuition
