@@ -9,4 +9,4 @@ class Solution:
                     unmatched_open -= 1
                 else:
                     moves_needed += 1
-        return unmatched_open + moves_needed
+        return unmatched_open + moves_needed 
