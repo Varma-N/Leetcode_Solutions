@@ -1,4 +1,4 @@
-```markdown
+
 # Problem 301: Remove Invalid Parentheses
 
 ## Intuition
