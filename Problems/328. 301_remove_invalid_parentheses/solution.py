@@ -23,4 +23,4 @@ class Solution:
                 
         ans = []
         remove(s, 0, 0, ('(', ')'))
-        return ans
+        return ans 
