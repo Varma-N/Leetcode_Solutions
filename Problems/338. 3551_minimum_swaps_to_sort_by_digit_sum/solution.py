@@ -8,7 +8,7 @@ class Solution:
         
         visited = [False] * len(nums)
         swaps = 0
-        
+         
         for i in range(len(nums)):
             if visited[i] or arr[i][2] == i:
                 continue
