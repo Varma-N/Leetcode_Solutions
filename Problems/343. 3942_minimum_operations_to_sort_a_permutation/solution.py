@@ -18,5 +18,5 @@ class Solution:
             
         if backward_breaks <= 1:
             ans = min(ans, n - idx, idx + 2)
-            
+             
         return ans if ans != float('inf') else -1
