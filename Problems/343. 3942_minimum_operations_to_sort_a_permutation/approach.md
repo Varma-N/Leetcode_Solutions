@@ -1,4 +1,3 @@
-```markdown
 # Problem 3942: Minimum Operations to Sort a Permutation
 
 ## Intuition
