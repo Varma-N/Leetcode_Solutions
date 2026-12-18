@@ -1,4 +1,3 @@
-```markdown
 # Problem 2409: Count Days Spent Together
 
 ## Intuition
