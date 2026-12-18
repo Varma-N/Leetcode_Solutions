@@ -18,5 +18,5 @@ class Solution:
         
         if endA < startB or endB < startA:
             return 0
-
+ 
         return min(endA, endB) - max(startA, startB) + 1
