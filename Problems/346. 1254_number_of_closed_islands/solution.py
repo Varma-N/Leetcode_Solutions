@@ -18,7 +18,7 @@ class Solution:
             if grid[r][0] == 0:
                 dfs(r, 0)
             if grid[r][cols - 1] == 0:
-                dfs(r, cols - 1)
+                dfs(r, cols - 1) 
                 
         for c in range(cols):
             if grid[0][c] == 0:
