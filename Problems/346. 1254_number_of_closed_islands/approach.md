@@ -1,8 +1,6 @@
 # Problem 1254: Number of Closed Islands
 
 ## Intuition
-[Provide a brief paragraph explaining the core idea or the "aha!" moment behind the algorithm.]
-
 A closed island is an island surrounded entirely by water (1s). This problem uses a depth-first search (DFS) approach to detect closed islands in a given grid. We first mark all the land on the boundary of the island, then mark the entire island as "closed".
 
 
