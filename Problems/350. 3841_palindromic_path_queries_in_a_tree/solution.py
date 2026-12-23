@@ -88,5 +88,5 @@ class Solution:
                 
                 path_mask = mask_u ^ mask_v ^ mask_lca
                 ans.append(path_mask & (path_mask - 1) == 0)
-                
+                 
         return ans
