@@ -1,8 +1,7 @@
-```markdown
 # Problem 3841: Palindromic Path Queries in a Tree
 
 ## Intuition
-[Provide a brief paragraph explaining the core idea or the "aha!" moment behind the algorithm.]
+A path can be rearranged into a palindrome if and only if at most one character appears an odd number of times, so represent each character as a bitmask and check whether the path's XOR mask has at most one set bit (via `mask & (mask - 1) == 0`). Because XOR is self-inverse, the mask on the simple path between `u` and `v` equals `xor(root, u) ^ xor(root, v) ^ mask(LCA(u, v))`, and flattening the tree with Euler tour (`tin`/`tout`) plus a Fenwick tree turns node updates and root-to-node XOR queries into fast `O(log n)` operations.
 
 ## Approach
 1. **Building the Tree:**
