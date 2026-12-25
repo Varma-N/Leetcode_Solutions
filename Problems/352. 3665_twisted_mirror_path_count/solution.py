@@ -26,7 +26,7 @@ class Solution:
                 
                 if not w0 and not w1:
                     continue
-                    
+                     
                 if grid[r][c] == 0:
                     tot = (w0 + w1) % MOD
                     if c + 1 < n:
