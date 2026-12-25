@@ -1,4 +1,3 @@
-```markdown
 # Problem 3665: Twisted Mirror Path Count
 
 ## Intuition
