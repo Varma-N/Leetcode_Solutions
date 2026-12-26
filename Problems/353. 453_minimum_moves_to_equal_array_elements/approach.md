@@ -1,4 +1,3 @@
-```markdown
 # Problem 453: Minimum Moves to Equal Array Elements
 
 ## Intuition
