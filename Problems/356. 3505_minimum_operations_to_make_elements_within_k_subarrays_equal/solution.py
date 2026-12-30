@@ -99,6 +99,6 @@ class Solution:
             new_dp = [float('inf')] * (n + 1)
             for j in range(i * x, n + 1):
                 new_dp[j] = min(new_dp[j - 1], dp[j - x] + costs[j - x])
-            dp = new_dp
+            dp = new_dp 
             
         return int(dp[n])
