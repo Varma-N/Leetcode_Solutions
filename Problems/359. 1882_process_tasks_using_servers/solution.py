@@ -21,5 +21,4 @@ class Solution:
             w, i = heapq.heappop(free_servers)
             ans.append(i)
             heapq.heappush(busy_servers, (t + time_needed, w, i))
-            
         return ans
