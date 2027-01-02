@@ -1,7 +1,7 @@
 # Problem 1882: Process Tasks Using Servers
 
 ## Intuition
-[Provide a brief paragraph explaining the core idea or the "aha!" moment behind the algorithm. For example: The core idea is to utilize a task queue and dynamically assign tasks to servers based on their weights. The algorithm leverages a heap data structure to efficiently select the best servers for each task.]
+The core idea is to simulate task scheduling with two min-heaps: one for available servers ordered by `(weight, index)` and one for busy servers ordered by `(free_time, weight, index)`. Because task i becomes available at second i, advancing a simulation clock to `max(i, busy_servers[0][0])` when free_servers is empty avoids idle busy-waiting while preserving the tie-breaking rules.
 
 ## Approach
 1. **Initialization:**
